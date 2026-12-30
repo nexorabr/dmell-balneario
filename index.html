@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>D’Mell Café | Café da manhã e cafés em Balneário Camboriú</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--vin:#3d0f1a;--dam:#7a2433;--ouro:#c29a52;--ouro-e:#8a6420;--creme:#f7efe1;--tinta:#2a1a18;--m:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Karla,system-ui,sans-serif;background:var(--creme);color:var(--tinta);line-height:1.55;font-size:17px;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bodoni Moda',serif;font-weight:500;line-height:1.08}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 var(--m)}
+section{padding:76px 0}
+.ey{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--ouro-e);margin-bottom:14px}
+.dk .ey{color:var(--ouro)}
+.btn{display:inline-block;background:var(--ouro);color:var(--vin);font-weight:700;padding:16px 26px;text-decoration:none;border:0;font-size:16px;font-family:inherit;cursor:pointer}
+.btn.l{background:transparent;color:var(--creme);border:1.5px solid var(--ouro)}
+.dk{background:var(--vin);color:var(--creme)}
+.dk2{background:var(--dam);color:var(--creme)}
+nav{position:absolute;top:0;left:0;right:0;z-index:5;padding:16px var(--m);display:flex;justify-content:space-between;align-items:center;color:var(--creme)}
+nav b{font-family:'Bodoni Moda',serif;font-size:21px;font-weight:500}
+nav a.btn{padding:10px 16px;font-size:14px}
+.top{background:var(--vin);color:var(--creme);position:relative}
+.top .ph{aspect-ratio:1/1;overflow:hidden}
+.top .ph img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px var(--m) 56px}
+.top h1{font-size:clamp(40px,11vw,76px);margin-bottom:18px}
+.top h1 em{color:var(--ouro);font-style:italic}
+.top p.lead{font-size:18px;opacity:.92;max-width:34em;margin-bottom:26px}
+.top .bt{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:860px){.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:100vh;max-height:980px}
+.top .ph{aspect-ratio:auto;order:2}.top .tx{order:1;align-self:center;padding:120px 56px 60px max(var(--m),calc((100vw - 1120px)/2))}}
+.faixa{background:var(--ouro);color:var(--vin);padding:20px 0;font-weight:700}
+.faixa .wrap{display:flex;justify-content:space-between;gap:10px 28px;flex-wrap:wrap}
+.faixa span{font-size:15px}
+.faixa strong{font-family:'Bodoni Moda',serif;font-size:22px}
+h2{font-size:clamp(32px,8vw,52px);margin-bottom:14px}
+.sub{max-width:38em;opacity:.85;margin-bottom:38px}
+.vit{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.it{min-width:0}
+.it .pic{aspect-ratio:4/5;overflow:hidden;background:#e8dcc6}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it h3{font-size:27px;margin:16px 0 6px}
+.it p{opacity:.85;margin-bottom:14px}
+.it a.btn{padding:12px 18px;font-size:15px}
+@media(min-width:760px){.vit{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}}
+.frase{text-align:center;padding:96px 0}
+.frase p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(28px,7vw,50px);line-height:1.2;max-width:20em;margin:0 auto}
+.oc{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
+.oc div{border-top:1px solid rgba(194,154,82,.5);padding:26px 0}
+.oc h3{font-size:26px;margin-bottom:6px;color:var(--ouro)}
+@media(min-width:760px){.oc{grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}}
+.casa{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.casa .imgs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.casa .imgs .pic{overflow:hidden;aspect-ratio:3/4}.casa img{width:100%;height:100%;object-fit:cover}
+.casa ul{list-style:none;padding:0;margin-top:18px}.casa li{padding:11px 0;border-bottom:1px solid rgba(42,26,24,.2)}
+@media(min-width:860px){.casa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}}
+.gal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.gal .pic{overflow:hidden;aspect-ratio:1/1}.gal img{width:100%;height:100%;object-fit:cover}
+.gal .pic.w{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:860px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .pic.w{grid-column:span 2;aspect-ratio:auto}}
+.dep{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.dep blockquote{background:var(--creme);color:var(--tinta);padding:28px;border-left:4px solid var(--ouro);white-space:pre-line}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:700;font-size:14px;color:var(--dam)}
+@media(min-width:860px){.dep{grid-template-columns:repeat(3,minmax(0,1fr))}}
+form[data-pedido]{max-width:640px}
+fieldset{border:0;padding:0;margin-bottom:18px}legend{font-family:'Bodoni Moda',serif;font-size:24px;margin-bottom:12px}
+fieldset label{display:block;padding:14px 16px;border:1.5px solid rgba(42,26,24,.25);margin-bottom:8px;cursor:pointer;background:#fffaf0}
+label:has(input[type=checkbox]:checked){background:var(--vin);color:var(--creme);border-color:var(--vin)}
+label:has(:focus-visible){outline:3px solid var(--ouro)}
+fieldset input{margin-right:10px;accent-color:var(--ouro)}
+form>label{display:block;font-weight:700;margin-bottom:6px}
+form input[type=text]{width:100%;padding:14px;border:1.5px solid rgba(42,26,24,.25);font:inherit;background:#fffaf0;margin-bottom:16px}
+[data-msg]{background:#efe3cc;padding:16px;margin-bottom:18px;font-size:15px}
+details{border-top:1px solid rgba(42,26,24,.25);padding:18px 0}details:last-child{border-bottom:1px solid rgba(42,26,24,.25)}
+summary{font-family:'Bodoni Moda',serif;font-size:22px;cursor:pointer}details p{margin-top:10px;opacity:.85}
+.hor{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(247,239,225,.25)}
+@media(min-width:860px){.hor{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:#24080f;color:rgba(247,239,225,.7);padding:34px 0 120px;font-size:14px}
+.fix{position:fixed;left:var(--m);right:var(--m);bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .35s}
+.fix.on{transform:none}
+@media(min-width:860px){.fix{left:auto;right:24px;width:auto}}
+@media(prefers-reduced-motion:reduce){.fix{transition:none}}
+</style></head><body>
+<header class="top">
+<nav><b>D’Mell Café</b><a class="btn" data-btn data-botao-topo href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></nav>
+<div class="ph"><img src="img/mesa.jpg" alt="Mesa de café da manhã com waffles, omelete, frutas, suco e cappuccino" width="1400" height="1050"></div>
+<div class="tx"><p class="ey" data-abre="0">Café e confeitaria · Balneário Camboriú</p>
+<h1 data-abre="1">A mesa do café da manhã <em>vem cheia.</em></h1>
+<p class="lead" data-abre="2">Waffles, omelete, frutas, bolo, suco e café, servidos na Av. Brasil. Escolha o que vai querer e chame no WhatsApp.</p>
+<div class="bt" data-cta-topo data-abre="3"><a class="btn" data-btn href="#pedido">Monte o seu pedido</a><a class="btn l" data-btn href="#vitrine">Ver o que servem</a></div></div>
+</header>
+<div class="faixa"><div class="wrap"><span><strong>4,4</strong> no Google</span><span><strong>801</strong> avaliações</span><span>Aberto todos os dias, das 9h às 21h</span></div></div>
+
+<section id="vitrine"><div class="wrap"><p class="ey">Da mesa</p><h2 data-entra="sobe">O que sai para as mesas</h2><p class="sub">Pratos e cafés que aparecem nas fotos da casa. Toque em pedir e a mensagem já vai pronta.</p>
+<div class="vit">
+<article class="it"><div class="pic" data-entra="foto"><div class="pic"><img src="img/waffle.jpg" alt="Waffles na travessa branca" loading="lazy"></div></div><h3>Waffles</h3><p>Para dividir no café da manhã ou comer devagar com um café.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20os%20waffles.">Pedir waffles</a></article>
+<article class="it"><div class="pic" data-entra="foto"><div class="pic"><img src="img/torrada.jpg" alt="Omelete e torradas" loading="lazy"></div></div><h3>Omelete e torradas</h3><p>O salgado da manhã, para quem começa o dia com fome de verdade.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20omelete%20com%20torradas.">Pedir omelete</a></article>
+<article class="it"><div class="pic" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Cappuccino com coração" loading="lazy"></div></div><h3>Cappuccino</h3><p>Para a pausa da tarde ou para fechar o café da manhã.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20um%20cappuccino.">Pedir cappuccino</a></article>
+<article class="it"><div class="pic" data-entra="foto"><div class="pic"><img src="img/fruta.jpg" alt="Frutas, bolo e iogurte com granola" loading="lazy"></div></div><h3>Frutas, bolo e iogurte</h3><p>Taça de frutas, fatias de bolo e iogurte com granola para o lado mais leve da mesa.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20frutas%2C%20bolo%20e%20iogurte.">Pedir frutas e bolo</a></article>
+<article class="it"><div class="pic" data-entra="foto"><div class="pic"><img src="img/prato.jpg" alt="Prato com morangos e creme de chocolate" loading="lazy"></div></div><h3>Morango com chocolate</h3><p>A sobremesa que pede mais uma xícara.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20o%20prato%20de%20morango%20com%20chocolate.">Pedir morango</a></article>
+<article class="it"><div class="pic" data-entra="foto"><div class="pic"><img src="img/prensa.jpg" alt="Prensa francesa e xícara" loading="lazy"></div></div><h3>Prensa francesa</h3><p>Bebida na prensa, servida com xícara para ir se servindo à vontade.</p><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site%20e%20quero%20a%20prensa%20francesa.">Pedir na prensa</a></article>
+</div></div></section>
+
+<section class="dk frase"><div class="wrap"><p data-palavras>Uma pausa bonita no meio do Centro, com xícara na mão e a mesa cheia.</p></div></section>
+
+<section class="dk2"><div class="wrap"><p class="ey" style="color:var(--ouro)">Para quando</p><h2 data-entra="sobe">Boa para qualquer hora do dia</h2><p class="sub">Funciona todos os dias, das 9h às 21h.</p>
+<div class="oc"><div><h3>Café da manhã</h3><p>Chegue com fome: a mesa de waffles, omelete e frutas é feita para dividir.</p></div><div><h3>Encontro de amigas</h3><p>Uma mesa grande, bolo para repartir e conversa sem pressa.</p></div><div><h3>Pausa da tarde</h3><p>Um cappuccino e uma sobremesa no meio da correria.</p></div><div><h3>Noite no Centro</h3><p>A casa fica aberta até as 21h para fechar o dia com um café.</p></div></div></div></section>
+
+<section><div class="wrap casa"><div><p class="ey">A casa</p><h2 data-entra="sobe">Na Av. Brasil, esquina com a calçada cheia</h2><p>O D’Mell Café fica no Centro de Balneário Camboriú, na Av. Brasil, 577. Quem passa pela calçada vê as mesas lá dentro e as de fora.</p>
+<ul><li>Av. Brasil, 577, Sala 01, Centro</li><li>Balneário Camboriú, SC</li><li>Todos os dias, das 9h às 21h</li><li>WhatsApp (47) 99905-4111</li></ul></div>
+<div class="imgs"><div class="pic" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada do D’Mell Café na Av. Brasil" loading="lazy"></div></div><div class="pic" data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão do café com cardápio na mesa" loading="lazy"></div></div></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><p class="ey">Galeria</p><h2>Um olhar pela casa</h2><div class="gal" style="margin-top:28px">
+<div class="pic w"><img src="img/esquina.jpg" alt="Esquina do café à noite" loading="lazy"></div><div class="pic"><img src="img/waffle.jpg" alt="Waffles" loading="lazy"></div><div class="pic"><img src="img/prato.jpg" alt="Morangos com chocolate" loading="lazy"></div><div class="pic"><img src="img/cafe.jpg" alt="Cappuccino" loading="lazy"></div><div class="pic"><img src="img/prensa.jpg" alt="Prensa francesa" loading="lazy"></div></div></div></section>
+
+<section class="dk"><div class="wrap"><p class="ey">Quem foi</p><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google.</p><div class="dep">
+<blockquote>O lugar é bem bonito, música ambiente instrumental agradavelmente baixinha. Mesmo estando numa esquina, não se escuta nada do trânsito lá fora. Pedi um chá, uma quiche e um camafeu que estavam muito gostosos.
+Gostei da experiência.<cite>Pati M. · no Google</cite></blockquote>
+<blockquote>Esse café ☕️  é lindo  maravilhoso SUPER  GOSTOSO  atendimento  nota 1.000 e os preços  maravilhosos  NÃO  É  CARO. Bora lá  tomar um café  em n Europa.<cite>Ana Paula A. · no Google</cite></blockquote>
+<blockquote>Ambiente super agradável e aconchegante. Atendimento de primeira. Cardápio com muita opção, sendo uma mais gostosa do que a outra. Gostei muito do café gelado chamado de Urso Polar, sendo um café expresso  servido com sorvete, chantily, leite de coco e coco ralado. Para acompanhar pedi um croissant com presunto de Parma e queijo brie. Foi uma boa pedida.<cite>Osmar G. · no Google</cite></blockquote></div></div></section>
+
+<section id="pedido"><div class="wrap"><p class="ey">Pedido</p><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer, e a mensagem vai pronta para o WhatsApp do café.</p>
+<form data-pedido="5547999054111" data-oi="Oi, D’Mell Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="waffles">Waffles</label><label><input type="checkbox" value="omelete com torradas">Omelete com torradas</label><label><input type="checkbox" value="cappuccino">Cappuccino</label><label><input type="checkbox" value="frutas, bolo e iogurte">Frutas, bolo e iogurte</label><label><input type="checkbox" value="morango com chocolate">Morango com chocolate</label><label><input type="checkbox" value="café na prensa francesa">Café na prensa francesa</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, D’Mell Café! Vim pelo site e quero fazer um pedido.</p>
+<a class="btn" data-btn data-envia href="https://wa.me/5547999054111" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+
+<section style="background:#efe3cc"><div class="wrap"><p class="ey">Dúvidas</p><h2>O que perguntam antes</h2><div style="margin-top:26px;max-width:760px">
+<details><summary>Como faço o pedido?</summary><p>Marque os itens acima e toque em enviar: a conversa abre no WhatsApp do café com a mensagem pronta.</p></details>
+<details><summary>Qual o horário?</summary><p>Todos os dias, das 9h às 21h, segundo a ficha do Google.</p></details>
+<details><summary>Onde fica?</summary><p>Av. Brasil, 577, Sala 01, Centro, Balneário Camboriú, SC.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: o café responde com os valores do dia.</p></details>
+<details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o cardápio completo?</summary><p>Pergunte no WhatsApp para saber o que tem hoje.</p></details></div></div></section>
+
+<section class="dk"><div class="wrap hor"><div><p class="ey">Horário e endereço</p><h2>Venha tomar um café</h2><p>Av. Brasil, 577, Sala 01<br>Centro, Balneário Camboriú, SC<br>WhatsApp (47) 99905-4111</p><p style="margin-top:22px"><a class="btn" data-btn target="_blank" rel="noopener" href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site.">Chamar no WhatsApp</a></p></div>
+<ul><li><span>Segunda</span><span>9h às 21h</span></li><li><span>Terça</span><span>9h às 21h</span></li><li><span>Quarta</span><span>9h às 21h</span></li><li><span>Quinta</span><span>9h às 21h</span></li><li><span>Sexta</span><span>9h às 21h</span></li><li><span>Sábado</span><span>9h às 21h</span></li><li><span>Domingo</span><span>9h às 21h</span></li></ul></div></section>
+<footer><div class="wrap">D’Mell Café · Av. Brasil, 577, Centro, Balneário Camboriú</div></footer>
+<a class="btn fix" id="fix" data-btn target="_blank" rel="noopener" href="https://wa.me/5547999054111?text=Oi%2C%20D%E2%80%99Mell%20Caf%C3%A9!%20Vim%20pelo%20site.">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',function(){document.getElementById('fix').classList.toggle('on',scrollY>700)},{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
